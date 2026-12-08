@@ -56,7 +56,7 @@ Voici un guide qui regroupe les remarques et astuces données lors des revues de
   <link rel="icon" href="favicon.ico">
   ```
 
-- **CSS** : `normalize.css` en local (pas de CDN), puis votre `main.css` après.
+- **CSS** : `normalize.css` en local (pas de CDN), puis votre `CSS/main.css` après.
 
 ### Règles de code
 

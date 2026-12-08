@@ -48,7 +48,7 @@ La bonne question : *« Est-ce que je serais à l'aise si un employeur, un incon
    1. Ajoute les éléments de base à ton fichier `index.html`
    1. Ajoute le reset CSS _Normalize.css_ (copie-le dans un dossier `css/`)
    1. Crée un fichier CSS de base `css/main.css` et ajoute les styles de base
-      * Le nom du fichier CSS est libre (`main.css`, `style.css`...), tant que ton `<link>` pointe dessus. Dans cet exercice, on utilise `css/main.css`.
+      * Le nom du fichier CSS est libre (`CSS/main.css`, `style.css`...), tant que ton `<link>` pointe dessus. Dans cet exercice, on utilise `css/main.css`.
    1. Crée et ajoute une **icône** à ton site (une seule ligne `<link rel="icon">` suffit)
    1. Crée la structure de base de ta page avec un **entête**, un **contenu principal** et un **pied de page**.
 1. Dans l'entête, ajoute une **image** (avatar ou illustration, voir plus haut).
