@@ -1,3 +1,6 @@
+
+Guillaume Oehrli
+
 # Crée ton CV HTML en ligne
 
 **C'est ton tour !** Réalise cet exercice étape par étape.
