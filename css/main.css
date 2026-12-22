@@ -1,3 +1,25 @@
+/* mes polices importées */
+@font-face {
+    font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+    font-family: 'Edu VIC WA NT Hand';
+    font-style: normal;
+    font-weight: 400;
+    src: url('../fonts/edu-vic-wa-nt-hand-v3-latin_latin-ext-regular.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* edu-vic-wa-nt-hand-700 - latin_latin-ext */
+@font-face {
+    font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+    font-family: 'Edu VIC WA NT Hand';
+    font-style: normal;
+    font-weight: 700;
+    src: url('../fonts/edu-vic-wa-nt-hand-v3-latin_latin-ext-700.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+:root {
+    --couleur-titre: #8B0000;
+}
+:root{
+    --couleur-head-foot: #0B1320;
+}
 *,
 *::before,
 *::after {
@@ -5,14 +27,14 @@
 }
 
 body {
-    font-family: system-ui, sans-serif;
+    font-family: Edu VIC WA NT Hand , sans-serif;
     font-size: 1.125rem;
-    line-height: 1.5;
+    line-height: 1.75;
     color: darkslategray;
     background-color: whitesmoke;
 }
 
-img {
+.photo {
     display: block;
     max-width: 100%;
     height: auto;
@@ -21,10 +43,27 @@ img {
 a {
     color: steelblue;
 }
-
-a:hover {
+nav a{
+    text-decoration: none;
+}
+nav a:hover {
     color: midnightblue;
 }
-h1 {
-    color : red;
+.Grand-titre, h2{
+    color: var(--couleur-titre);
+    front-size : 4rem;
+    text-transform: uppercase;
+}
+header{
+    color : var( --couleur-head-foot);
+    font-weight: 800;
+}
+
+footer{
+    color: var( --couleur-head-foot);
+    text-align: center;
+    font-style: italic;
+}
+footer a:hover{
+    color: midnightblue;
 }
